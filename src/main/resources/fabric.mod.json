@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "donutsmp_payy",
+  "version": "1.0.0",
+  "name": "DonutsMP Payy",
+  "description": "Client-sided fake payment system for DonutsMP with a 2% tax.",
+  "environment": "client",
+  "entrypoints": {
+    "main": ["com.donutsmp.payy.DonutsmpPayyMod"],
+    "client": ["com.donutsmp.payy.DonutsmpPayyClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
